@@ -44,5 +44,4 @@ Python, Pandas, Matplotlib, Jupyter Notebook
 - Keep UPI checkout smooth and reliable.
 - Record every amount and rating for stronger analysis.
 
-## Limitations
-Only 37 orders are analysed, so the findings are early indications. The data names no currency; rupees are assumed. `ORD1027` is shared by two different customers, and both orders are kept.
+
